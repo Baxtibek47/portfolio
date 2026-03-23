@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Portfoliom</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Umumiy stillar */
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #0f172a;
+            --text-color: #f8fafc;
+            --card-bg: #1e293b;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        container {
+            width: 85%;
+            max-width: 1100px;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        /* Navigatsiya */
+        nav {
+            background: rgba(15, 23, 42, 0.9);
+            height: 70px;
+            display: flex;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        #hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+        }
+
+        #hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        #hero p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: #fff;
+            padding: 12px 25px;
+            margin-top: 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-3px);
+        }
+
+        /* Bo'limlar */
+        section {
+            padding: 100px 0;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        /* Loyihalar Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+            border: 1px solid #334155;
+        }
+
+        .project-card:hover {
+            border-color: var(--primary-color);
+            transform: scale(1.02);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+        }
+
+        /* Ko'nikmalar */
+        .skills-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-item {
+            background: #334155;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Aloqa */
+        footer {
+            text-align: center;
+            padding: 50px 0;
+            background: #020617;
+        }
+
+        @media (max-width: 768px) {
+            #hero h1 { font-size: 2.5rem; }
+            nav ul { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <div style="font-size: 1.5rem; font-weight: bold;">PORTFOLIO.</div>
+            <ul>
+                <li><a href="#hero">Bosh sahifa</a></li>
+                <li><a href="#about">Men haqimda</a></li>
+                <li><a href="#projects">Loyihalar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <h1>Salom, men <span style="color: var(--primary-color);">Ali Valiyev</span></h1>
+        <p>Full-stack dasturchi va kreativ muammolar yechuvchisi.</p>
+        <a href="#projects" class="btn">Ishlarimni ko'ring</a>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>Men haqimda</h2>
+            <p style="text-align: center; max-width: 700px; margin: auto;">
+                Men 3 yildan beri zamonaviy veb-saytlar va ilovalar yaratish bilan shug'ullanaman. 
+                Foydalanuvchilarga qulay va tez ishlovchi interfeyslar yaratish mening asosiy maqsadimdir.
+            </p>
+            <div class="skills-list" style="margin-top: 30px;">
+                <span class="skill-item">HTML/CSS</span>
+                <span class="skill-item">JavaScript</span>
+                <span class="skill-item">React</span>
+                <span class="skill-item">Python</span>
+                <span class="skill-item">PostgreSQL</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Loyihalarim</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>E-Commerce Sayt</h3>
+                    <p>Onlayn do'kon uchun to'liq funksional platforma. To'lov tizimlari va admin panel bilan.</p>
+                    <a href="#" style="color: var(--primary-color);">Ko'rish &rarr;</a>
+                </div>
+                <div class="project-card">
+                    <h3>Task Manager</h3>
+                    <p>Jamoalar uchun vazifalarni boshqarish ilovasi. Real-time chat va bildirishnomalar bilan.</p>
+                    <a href="#" style="color: var(--primary-color);">Ko'rish &rarr;</a>
+                </div>
+                <div class="project-card">
+                    <h3>Ob-havo Bot</h3>
+                    <p>Telegram orqali dunyo shaharlaridagi ob-havo ma'lumotlarini beruvchi aqlli bot.</p>
+                    <a href="#" style="color: var(--primary-color);">Ko'rish &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" style="text-align: center;">
+            <h2>Men bilan bog'laning</h2>
+            <p>Loyiha bo'yicha taklifingiz bormi yoki savollaringiz? Yozing!</p>
+            <a href="mailto:email@example.com" class="btn">Email yuborish</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ali Valiyev. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
